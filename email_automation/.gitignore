@@ -1,0 +1,11 @@
+@'
+venv/
+.venv/
+.env
+**/.env
+__pycache__/
+*.pyc
+*.db
+*.zip
+~$*
+'@ | Set-Content .gitignore

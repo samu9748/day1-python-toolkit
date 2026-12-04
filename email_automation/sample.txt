@@ -1,0 +1,2 @@
+Hello! I am learning Python Full Stack Development.
+This is my exception handling practical task.

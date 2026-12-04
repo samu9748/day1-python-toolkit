@@ -7,3 +7,6 @@ __pycache__/
 *.db
 *.zip
 ~$*
+app.log
+*.log
+.pytest_cache/

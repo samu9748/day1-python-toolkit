@@ -1,0 +1,25 @@
+{"time": "2026-12-03 12:54:19,695", "level": "INFO", "module": "<string>", "message": "Logger working"}
+{"time": "2026-12-03 12:56:35,366", "level": "INFO", "module": "decorators", "message": "CACHE MISS <lambda>(5,)"}
+{"time": "2026-12-03 12:56:35,367", "level": "INFO", "module": "decorators", "message": "CACHE HIT <lambda>(5,)"}
+{"time": "2026-12-03 12:57:38,366", "level": "INFO", "module": "decorators", "message": "Calling create"}
+{"time": "2026-12-03 12:57:38,373", "level": "INFO", "module": "decorators", "message": "create finished"}
+{"time": "2026-12-03 13:00:42,715", "level": "INFO", "module": "decorators", "message": "Calling create"}
+{"time": "2026-12-03 13:00:42,723", "level": "INFO", "module": "decorators", "message": "create finished"}
+{"time": "2026-12-03 13:00:42,724", "level": "INFO", "module": "decorators", "message": "Calling create"}
+{"time": "2026-12-03 13:00:42,731", "level": "INFO", "module": "decorators", "message": "create finished"}
+{"time": "2026-12-03 13:00:42,732", "level": "INFO", "module": "decorators", "message": "Calling create"}
+{"time": "2026-12-03 13:00:42,738", "level": "INFO", "module": "decorators", "message": "create finished"}
+{"time": "2026-12-03 13:00:42,739", "level": "INFO", "module": "decorators", "message": "import_csv took 0.024s"}
+{"time": "2026-12-03 13:00:42,740", "level": "ERROR", "module": "decorators", "message": "import_json failed: [Errno 2] No such file or directory: 'data/students.json'"}
+{"time": "2026-12-03 13:00:42,740", "level": "INFO", "module": "decorators", "message": "import_json took 0.001s"}
+{"time": "2026-12-03 13:06:27,169", "level": "INFO", "module": "decorators", "message": "Calling create"}
+{"time": "2026-12-03 13:06:27,174", "level": "INFO", "module": "decorators", "message": "create finished"}
+{"time": "2026-12-03 13:08:14,531", "level": "INFO", "module": "decorators", "message": "Calling create"}
+{"time": "2026-12-03 13:08:14,542", "level": "INFO", "module": "decorators", "message": "create finished"}
+{"time": "2026-12-03 13:08:14,544", "level": "INFO", "module": "decorators", "message": "Calling update"}
+{"time": "2026-12-03 13:08:14,553", "level": "INFO", "module": "decorators", "message": "update finished"}
+{"time": "2026-12-03 13:08:14,556", "level": "INFO", "module": "decorators", "message": "Calling delete"}
+{"time": "2026-12-03 13:08:14,565", "level": "INFO", "module": "decorators", "message": "delete finished"}
+{"time": "2026-12-03 13:08:14,573", "level": "INFO", "module": "decorators", "message": "CACHE MISS square(4,)"}
+{"time": "2026-12-03 13:08:14,574", "level": "INFO", "module": "decorators", "message": "CACHE HIT square(4,)"}
+{"time": "2026-12-03 13:08:14,580", "level": "ERROR", "module": "decorators", "message": "fail failed: boom"}

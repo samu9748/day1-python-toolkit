@@ -30,4 +30,5 @@ python main.py list-students
 pytest -v
 
 ## Screenshots
-Add screenshots here later.
+![Students](Students.png.png)
+![Tests](test.png.png)
